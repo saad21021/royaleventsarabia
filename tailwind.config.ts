@@ -46,7 +46,8 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["Inter", "Segoe UI", "system-ui", "sans-serif"],
-        serif: ["Georgia", "Times New Roman", "serif"]
+        serif: ["Georgia", "Times New Roman", "serif"],
+        cursive: ["Segoe Script", "Brush Script MT", "Lucida Handwriting", "cursive"]
       }
     }
   },

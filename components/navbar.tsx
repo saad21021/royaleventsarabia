@@ -23,7 +23,7 @@ export function Navbar() {
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-3">
           <Image src="/brand/logo.jpeg" alt="Royal Events Arabia logo" width={42} height={42} className="h-10 w-10 rounded-md object-cover" />
-          <span className="font-serif text-xl font-bold tracking-normal">{brand.name}</span>
+          <span className="font-cursive text-xl font-bold tracking-normal">{brand.name}</span>
         </Link>
         <nav className="hidden items-center gap-7 md:flex">
           {links.map((link) => (
@@ -51,7 +51,7 @@ export function Navbar() {
       {open && (
         <div className="fixed inset-0 z-50 bg-background p-5 md:hidden">
           <div className="flex items-center justify-between">
-            <span className="font-serif text-2xl font-bold">{brand.name}</span>
+            <span className="font-cursive text-2xl font-bold">{brand.name}</span>
             <button aria-label="Close menu" onClick={() => setOpen(false)}>
               <X className="h-6 w-6" />
             </button>

@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="border-t bg-card">
       <div className="container grid gap-8 py-10 md:grid-cols-[1.3fr_1fr_1fr]">
         <div>
-          <h2 className="font-serif text-2xl font-bold">{brand.name}</h2>
+          <h2 className="font-cursive text-2xl font-bold">{brand.name}</h2>
           <p className="mt-3 max-w-md text-sm leading-6 text-muted-foreground">
             Inquiry-led event discovery for weddings, birthdays, engagements, anniversaries, baby showers, private parties, and corporate events.
           </p>
