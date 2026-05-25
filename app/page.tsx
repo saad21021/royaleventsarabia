@@ -60,13 +60,13 @@ export default function Home() {
           <FadeIn delay={0.1}>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="overflow-hidden rounded-lg border bg-white p-4 shadow-soft sm:col-span-2">
-                <Image src="/brand/logo.jpeg" alt="Royal Events Arabia logo" width={1200} height={900} priority className="mx-auto max-h-[430px] w-full object-contain" />
+                <Image src="/brand/logo.jpeg" alt="Royal Events Arabia logo" width={1200} height={900} priority className="mx-auto max-h-[430px] w-[112%] max-w-none object-contain" />
               </div>
               <div className="overflow-hidden rounded-lg border bg-white p-3 shadow-sm">
-                <Image src="/brand/coming-soon.jpeg" alt="Royal Events Arabia balloon decor" width={900} height={900} className="aspect-square w-full object-contain" />
+                <Image src="/brand/coming-soon.jpeg" alt="Royal Events Arabia balloon decor" width={900} height={900} className="mx-auto aspect-square w-[112%] max-w-none object-contain" />
               </div>
               <div className="overflow-hidden rounded-lg border bg-white p-3 shadow-sm">
-                <Image src="/brand/arabic-coming-soon.jpeg" alt="Royal Events Arabia Arabic logo artwork" width={900} height={900} className="aspect-square w-full object-contain" />
+                <Image src="/brand/arabic-coming-soon.jpeg" alt="Royal Events Arabia Arabic logo artwork" width={900} height={900} className="mx-auto aspect-square w-[112%] max-w-none object-contain" />
               </div>
             </div>
           </FadeIn>
