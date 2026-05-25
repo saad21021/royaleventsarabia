@@ -9,14 +9,14 @@ export function Footer() {
         <div>
           <h2 className="font-cursive text-2xl font-bold">{brand.name}</h2>
           <p className="mt-3 max-w-md text-sm leading-6 text-muted-foreground">
-            Inquiry-led event discovery for weddings, birthdays, engagements, anniversaries, baby showers, private parties, and corporate events.
+            Turning moments into unforgettable experiences across weddings, birthdays, corporate events, and private celebrations in Muscat, Oman.
           </p>
         </div>
         <div className="grid gap-3 text-sm">
-          <Link href="/venues">Explore venues</Link>
-          <Link href="/services">Browse services</Link>
-          <Link href="/dashboard/vendor">Vendor dashboard</Link>
-          <Link href="/signup">Create account</Link>
+          <Link href="/">Home</Link>
+          <Link href="/inquiry">Inquiry</Link>
+          <a href={brand.instagram} target="_blank" rel="noreferrer">Instagram</a>
+          <a href={`https://wa.me/${brand.whatsapp.replace("+", "")}`} target="_blank" rel="noreferrer">WhatsApp</a>
         </div>
         <div className="grid gap-3 text-sm text-muted-foreground">
           <a href={`https://wa.me/${brand.whatsapp.replace("+", "")}`} target="_blank" rel="noreferrer" className="flex items-center gap-2">

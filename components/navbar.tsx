@@ -2,17 +2,15 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, MessageCircle, X } from "lucide-react";
+import { Instagram, Menu, MessageCircle, X } from "lucide-react";
 import { useState } from "react";
 import { brand } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const links = [
-  { href: "/venues", label: "Venues" },
-  { href: "/services", label: "Services" },
-  { href: "/inquiry", label: "Inquiry" },
-  { href: "/dashboard/user", label: "Dashboard" }
+  { href: "/", label: "Home" },
+  { href: "/inquiry", label: "Inquiry" }
 ];
 
 export function Navbar() {
@@ -40,32 +38,33 @@ export function Navbar() {
               WhatsApp
             </a>
           </Button>
-          <Button asChild size="sm">
-            <Link href="/login">Sign in</Link>
-          </Button>
+          <Button asChild size="sm"><Link href="/inquiry">Contact</Link></Button>
         </div>
-        <button className="md:hidden" aria-label="Open menu" onClick={() => setOpen(true)}>
-          <Menu className="h-6 w-6" />
+        <button className="md:hidden" aria-label="Toggle menu" onClick={() => setOpen((value) => !value)}>
+          {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
       {open && (
-        <div className="fixed inset-0 z-50 bg-background p-5 md:hidden">
-          <div className="flex items-center justify-between">
-            <span className="font-cursive text-2xl font-bold">{brand.name}</span>
-            <button aria-label="Close menu" onClick={() => setOpen(false)}>
-              <X className="h-6 w-6" />
-            </button>
-          </div>
-          <div className="mt-8 grid gap-4">
+        <div className="border-t bg-background shadow-soft md:hidden">
+          <div className="container grid gap-3 py-4">
             {links.map((link) => (
-              <Link key={link.href} href={link.href} onClick={() => setOpen(false)} className="rounded-md border p-4 text-lg font-semibold">
+              <Link key={link.href} href={link.href} onClick={() => setOpen(false)} className="rounded-md border bg-card p-3 text-base font-semibold">
                 {link.label}
               </Link>
             ))}
-            <div className="flex gap-3">
+            <div className="grid grid-cols-[auto_1fr_1fr] gap-2">
               <ThemeToggle />
-              <Button asChild className="flex-1">
-                <Link href="/inquiry" onClick={() => setOpen(false)}>Send Inquiry</Link>
+              <Button asChild variant="outline">
+                <a href={brand.instagram} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
+                  <Instagram className="h-4 w-4" />
+                  Instagram
+                </a>
+              </Button>
+              <Button asChild>
+                <a href={`https://wa.me/${brand.whatsapp.replace("+", "")}`} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
+                  <MessageCircle className="h-4 w-4" />
+                  WhatsApp
+                </a>
               </Button>
             </div>
           </div>
